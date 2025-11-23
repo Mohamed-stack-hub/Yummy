@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <!-- Icons Kit -->
+    <script
+      src="https://kit.fontawesome.com/6eb91bcfae.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- google fonts (Poppin)  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Googgle Fonts (Montasrrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="./imgs/yummy.ico" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main-style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Side Nav-bar -->
+    <div class="nav-bar">
+      <div class="logo">
+        <img src="./imgs/logo.png" alt="" />
+      </div>
+      <div class="menu">
+        <button id="menuBtn">
+          <i class="fa-solid fa-align-justify"></i>
+        </button>
+
+        <div id="sideMenu" class="hidden">
+          <button id="closeBtn">
+            <i class="fa-solid fa-xmark text-white"></i>
+          </button>
+          <ul>
+            <li><a href="searchPage.html">Search</a></li>
+            <li><a href="Categories.html">Categories</a></li>
+            <li><a href="area.html">Area</a></li>
+            <li><a href="Ingredients.html">Ingredients</a></li>
+            <li><a href="contact.html">contact</a></li>
+          </ul>
+          <div class="social-icons">
+            <!-- أيقونات السوشيال -->
+          </div>
+          <p>Copyright © 2019 All Rights Reserved.</p>
+        </div>
+      </div>
+      <div class="social-links d-flex flex-column align-items-center gap-3">
+        <i class="fa-solid fa-globe"></i>
+        <i class="fa-solid fa-share-nodes"></i>
+      </div>
+    </div>
+    <div class="search mt-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <input
+              class="form-control"
+              type="text"
+              placeholder="Search By Name"
+              id="nameSearch"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              class="form-control"
+              type="text"
+              placeholder="Search By letters"
+              id="searchLetters"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-5">
+      <div class="row" id="mealMarkupSearch"></div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
